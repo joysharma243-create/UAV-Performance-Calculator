@@ -143,3 +143,12 @@ The calculated endurance should not be treated as guaranteed flight time or used
 Ayush Sharma
 
 Aerospace & UAV Systems Engineering
+
+## Running Unit Tests
+
+The project includes unit tests to verify the engineering calculations.
+
+Run the following command from the project root:
+
+```bash
+python -m unittest discover -s tests -v
